@@ -6,6 +6,7 @@ from sklearn.preprocessing import PolynomialFeatures
 data: pd.DataFrame = pd.read_csv("./iris.csv")
 
 x: pd.DataFrame = data.drop(columns=["petal_width", "species"])
+""" ENCODE SPECIES! """
 y: pd.Series = data["petal_width"]
 
 lr = LinearRegression()
